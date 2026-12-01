@@ -2,7 +2,7 @@
        (name 'guix-science)
        (url "https://codeberg.org/guix-science/guix-science.git")
        (branch "master")
-       (commit "79bf6e6422aa8ffe2ff1b7e8ffba51fe33fbeec6")
+       (commit "6495b2b1e655cd2e23d0e1407da096140f0dc7cd")
        (introduction
         (make-channel-introduction
          "b1fe5aaff3ab48e798a4cce02f0212bc91f423dc"
@@ -12,7 +12,7 @@
        (name 'guix-arg)
        (url "https://codeberg.org/alxsim/guix-arg.git")
        (branch "main")
-       (commit "7b7b8811995bb4fc7e2e38e57651969dba2a0fe9")
+       (commit "39627e6970bf0dda04bf7731a6cf03c3495295f4")
        (introduction
         (make-channel-introduction
          "bfe08d197d172e65b878599fc30c09ea838a2899"
@@ -22,7 +22,7 @@
        (name 'alx-bioinfo)
        (url "https://codeberg.org/alxsim/alx-bioinfo.git")
        (branch "main")
-       (commit "c70250cd1f12ed6db8c00e220e8b380747ca8e91")
+       (commit "dfd6d1f3fe8b1c6b9cb971e95da9077ece18a15d")
        (introduction
         (make-channel-introduction
          "faca221e76565eedff8e497c7d2bb91622d28a14"
@@ -32,7 +32,7 @@
        (name 'guix)
        (url "https://git.guix.gnu.org/guix.git")
        (branch "master")
-       (commit "7c76ac3104534da484372241010dab32a0cf65b2")
+       (commit "3ebb64ed5881016a1db6eaea39f2dff9df736da4")
        (introduction
         (make-channel-introduction
          "9edb3f66fd807b096b48283debdcddccfea34bad"
@@ -42,4 +42,4 @@
        (name 'guix-cran)
        (url "https://codeberg.org/guix-science/guix-cran.git")
        (branch "master")
-       (commit "84d96501e39de0b8bc2157cebb64abf4e8850452")))
+       (commit "de0c7197174e452ebc9bea1983487649bb9a7546")))
